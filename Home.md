@@ -1,4 +1,4 @@
-**xSerialize** is implementation of objects serialization in Java oriented on multiple formats support with base implementation of _JSON_ / _BJSON_ formats.
+**xSerialize** is implementation of objects serialization in Java that is oriented on multiple formats support with base implementation of _JSON_ / _BJSON_ formats.
 
 It is inspired by quick false search for java _BJSON_ implementation to use with _HBase_ / _MapR DB_. Just didn't find suitable solutions.
 
